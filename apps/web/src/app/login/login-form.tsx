@@ -29,7 +29,8 @@ export default function LoginForm(){
        })
 
        if (error) {
-        setError("Unable to sign in. Check your email and password.")
+        console.error("Supabase Login error:", error.message)
+        setError(error.message)
         setLoading(false)
         return
        }
