@@ -243,11 +243,12 @@ export default function ProductionEntryForm({
 
         <div className="mt-6 grid gap-5 sm:grid-cols-2">
           <div>
-            <label className="mb-2 block text-sm font-medium">
+            <label htmlFor="production-location" className="mb-2 block text-sm font-medium">
               Production location
             </label>
 
             <select
+              id="production-location"
               value={locationId}
               onChange={(event) => setLocationId(event.target.value)}
               required
@@ -262,11 +263,12 @@ export default function ProductionEntryForm({
           </div>
 
           <div>
-            <label className="mb-2 block text-sm font-medium">
+            <label htmlFor="production-date" className="mb-2 block text-sm font-medium">
               Production date
             </label>
 
             <input
+              id="production-date"
               type="date"
               value={productionDate}
               onChange={(event) => setProductionDate(event.target.value)}
