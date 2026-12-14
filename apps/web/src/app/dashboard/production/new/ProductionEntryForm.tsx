@@ -311,11 +311,12 @@ export default function ProductionEntryForm({
 
         <div className="mt-6 grid gap-5 sm:grid-cols-3">
           <div>
-            <label className="mb-2 block text-sm font-medium">
+            <label htmlFor="total-bricks" className="mb-2 block text-sm font-medium">
               Total bricks produced
             </label>
 
             <input
+              id="total-bricks"
               type="number"
               min="1"
               step="1"
@@ -328,11 +329,12 @@ export default function ProductionEntryForm({
           </div>
 
           <div>
-            <label className="mb-2 block text-sm font-medium">
+            <label htmlFor="rejected-bricks" className="mb-2 block text-sm font-medium">
               Rejected bricks
             </label>
 
             <input
+              id="rejected-bricks"
               type="number"
               min="0"
               step="1"

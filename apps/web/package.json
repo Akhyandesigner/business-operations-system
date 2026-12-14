@@ -2,12 +2,14 @@
   "name": "@business/web",
   "version": "0.1.0",
   "private": true,
+  "description": "Web application for the business operations system",
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "vitest",
+    "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
